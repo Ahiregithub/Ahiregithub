@@ -24,7 +24,7 @@ I’m Nandini, based in India. I build pipelines for machine data and tools that
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 <sub>01 &nbsp; / &nbsp; DATA ENGINEERING</sub>
 <h3><a href="https://github.com/vaishnavSD/BDA-Hackathon-">FactoryPulse ↗</a></h3>
 <p>For our factory monitoring project, I built the PySpark batch pipeline that processes historical machine data.</p>
