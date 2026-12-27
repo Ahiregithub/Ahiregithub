@@ -1,81 +1,39 @@
-<img src="http://mathionix.com/wp-content/uploads/2024/12/Data-analysis.gif" width="960" height="500"/>
-<h1 align="center">Hi 👋, I'm Nandini Ahire</h1>
-<h3 align="center">A passionate Data Analyst from India</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/926537/screenshots/4502924/data2.gif">
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nandini-ahire&label=Profile%20views&color=0e75b6&style=flat" alt="nandini-ahire" /> </p>
-
-- 🔭 I’m currently working on **Data Analytics & Visualization Projects**  
-- 🌱 I’m currently learning **Machine Learning & Deep Learning**  
-- 💬 Ask me about **Python, SQL, Power BI, Tableau, Excel**  
-- 📫 How to reach me **ahirenandini354@gmail.com**  
-- ⚡ Fun fact **I love finding insights hidden in data!**  
-
----
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/nandini-ahire-283622234" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nandini-ahire" height="30" width="40" /></a>
+<h1 align="center">Hi 👋, I’m Nandini Ahire</h1>
+<h3 align="center">Data Engineering · Data Analytics · AI</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1800&color=8974E8&center=true&vCenter=true&width=450&lines=Building+PySpark+pipelines;Exploring+data+with+SQL;Turning+questions+into+charts" alt="PySpark pipelines, SQL analysis and AI-powered charts">
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/nandini-ahire-283622234"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:ahirenandini354@gmail.com"><img src="https://img.shields.io/badge/Email-6246B5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
----
+## About me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-<a href="https://www.microsoft.com/en-us/microsoft-365/excel" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/color/48/000000/microsoft-excel-2019--v1.png" alt="excel" width="40" height="40"/> </a>
-<a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/color/48/power-bi.png" alt="powerbi" width="40" height="40"/> </a>
-<a href="https://public.tableau.com/" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/color/48/tableau-software.png" alt="tableau" width="40" height="40"/> </a>
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://numfocus.org/wp-content/uploads/2016/07/pandas-logo-300.png" alt="pandas" width="40" height="40"/> </a>
-<a href="https://numpy.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/NumPy_logo_2020.svg" alt="numpy" width="40" height="40"/> </a>
-<a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://scikit-learn.org/stable/_static/scikit-learn-logo-small.png" alt="scikit-learn" width="40" height="40"/> </a>
-<a href="https://matplotlib.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" alt="matplotlib" width="40" height="40"/> </a>
-<a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer">
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/>
-</a>
-<a href="https://www.php.net/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="40" height="40"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/>
-</a>
-<a href="https://isocpp.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-</a>
+I’m based in India. I build PySpark pipelines and use SQL, Python and Power BI to explore business questions. My latest project lets people ask questions in English or Hinglish and check the SQL behind each answer.
 
-</p>
+## Featured projects
 
----
+### [FactoryPulse](https://github.com/vaishnavSD/BDA-Hackathon-) · Data engineering
 
-[![Nandini's GitHub activity graph](https://activity-graph.herokuapp.com/graph?username=Ahiregithub&theme=xcode)](https://github.com/Ahiregithub)
+How can a factory use historical machine data alongside live alerts? Our hackathon team built a monitoring platform that combines batch processing with streaming data.
 
+**My contribution** was the [PySpark batch ETL pipeline](https://github.com/vaishnavSD/BDA-Hackathon-/pull/1) for processing historical data. The linked pull request shows the code I submitted and merged.
 
-[![Nandini's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Ahiregithub&theme=xcode)](https://github.com/Ahiregithub)
+### [QueryMind AI](https://github.com/Ahiregithub/QueryMind-AI) · Analytics & AI
 
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Ahiregithub&show_icons=true&locale=en&layout=compact&theme=tokyonight" 
-             alt="Ahiregithub" width="360" />
-      </td>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=Ahiregithub&show_icons=true&theme=tokyonight" 
-             alt="nandiniahire's GitHub stats" />
-      </td>
-    </tr>
-  </table>
-</div>
+> “How did revenue change month by month?”
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Ahiregithub&theme=tokyonight&hide_border=false" 
-       alt="GitHub Streak Stats for nandiniahire" />
-</div>
+I built QueryMind to let people explore data in English or Hinglish. It reads the database schema, generates and validates read-only SQL, then displays the results as tables and charts. You can ask a follow-up question without repeating the context.
 
+[![QueryMind showing monthly revenue and insights for a fictional sales dataset](https://raw.githubusercontent.com/Ahiregithub/QueryMind-AI/main/docs/screenshots/analytics-chart.jpg)](https://github.com/Ahiregithub/QueryMind-AI#product-preview)
 
+*Monthly revenue analysis using fictional sales data.* [See the SQL and results](https://github.com/Ahiregithub/QueryMind-AI/blob/main/docs/screenshots/query-results.jpg) · [Run the demo](https://github.com/Ahiregithub/QueryMind-AI#run-locally-with-docker)
 
+## Tools and techniques
 
+| Area | What I use |
+| --- | --- |
+| Data engineering | PySpark, Python, SQL, MySQL, Docker |
+| Data analytics | Power BI, Tableau, Excel, Python |
+| AI applications | Text-to-SQL, schema retrieval, SQL validation, FastAPI |
