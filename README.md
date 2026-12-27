@@ -1,5 +1,6 @@
-<h1 align="center">Hi 👋, I’m Nandini Ahire</h1>
-<h3 align="center">Data Engineering · Data Analytics · AI</h3>
+<img width="100%" alt="Nandini Ahire" src="https://capsule-render.vercel.app/api?type=waving&color=0:101B42,55:5035AB,100:087E91&height=175&section=header&text=Nandini%20Ahire&fontSize=50&fontColor=ffffff&fontAlignY=38"/>
+
+<h3 align="center">Data Engineering &nbsp; · &nbsp; Data Analytics &nbsp; · &nbsp; AI</h3>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1800&color=8974E8&center=true&vCenter=true&width=450&lines=Building+PySpark+pipelines;Exploring+data+with+SQL;Turning+questions+into+charts" alt="PySpark pipelines, SQL analysis and AI-powered charts">
 </p>
@@ -8,32 +9,23 @@
   <a href="mailto:ahirenandini354@gmail.com"><img src="https://img.shields.io/badge/Email-6246B5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-## About me
+I’m Nandini, based in India. I build pipelines for machine data and tools that let people explore databases in English or Hinglish. I like making it easy to trace a chart back to the SQL behind it.
 
-I’m based in India. I build PySpark pipelines and use SQL, Python and Power BI to explore business questions. My latest project lets people ask questions in English or Hinglish and check the SQL behind each answer.
+## Selected work
 
-## Featured projects
-
-### [FactoryPulse](https://github.com/vaishnavSD/BDA-Hackathon-) · Data engineering
-
-How can a factory use historical machine data alongside live alerts? Our hackathon team built a monitoring platform that combines batch processing with streaming data.
-
-**My contribution** was the [PySpark batch ETL pipeline](https://github.com/vaishnavSD/BDA-Hackathon-/pull/1) for processing historical data. The linked pull request shows the code I submitted and merged.
-
-### [QueryMind AI](https://github.com/Ahiregithub/QueryMind-AI) · Analytics & AI
-
-> “How did revenue change month by month?”
-
-I built QueryMind to let people explore data in English or Hinglish. It reads the database schema, generates and validates read-only SQL, then displays the results as tables and charts. You can ask a follow-up question without repeating the context.
-
-[![QueryMind showing monthly revenue and insights for a fictional sales dataset](https://raw.githubusercontent.com/Ahiregithub/QueryMind-AI/main/docs/screenshots/analytics-chart.jpg)](https://github.com/Ahiregithub/QueryMind-AI#product-preview)
-
-*Monthly revenue analysis using fictional sales data.* [See the SQL and results](https://github.com/Ahiregithub/QueryMind-AI/blob/main/docs/screenshots/query-results.jpg) · [Run the demo](https://github.com/Ahiregithub/QueryMind-AI#run-locally-with-docker)
-
-## Tools and techniques
-
-| Area | What I use |
-| --- | --- |
-| Data engineering | PySpark, Python, SQL, MySQL, Docker |
-| Data analytics | Power BI, Tableau, Excel, Python |
-| AI applications | Text-to-SQL, schema retrieval, SQL validation, FastAPI |
+<table>
+<tr>
+<td width="50%" valign="top">
+<sub>01 &nbsp; / &nbsp; DATA ENGINEERING</sub>
+<h3>FactoryPulse</h3>
+<p>For our factory monitoring project, I built the PySpark batch pipeline that processes historical machine data.</p>
+<a href="https://github.com/vaishnavSD/BDA-Hackathon-/pull/1"><b>Explore my ETL code →</b></a>
+</td>
+<td width="50%" valign="top">
+<sub>02 &nbsp; / &nbsp; AI + ANALYTICS</sub>
+<h3>QueryMind AI</h3>
+<p>I built a database assistant that turns questions into read-only SQL and remembers context across follow-up questions.</p>
+<a href="https://github.com/Ahiregithub/QueryMind-AI"><b>Explore the repository →</b></a>
+</td>
+</tr>
+</table>
