@@ -20,13 +20,13 @@ I’m Nandini, based in India. I build pipelines for machine data and tools that
 | Analytics & visualization | Power BI · Tableau · Excel · Pandas · NumPy |
 | AI & machine learning | Scikit-learn · Generative AI · LLMs · RAG · Text-to-SQL |
 | Cloud & development | AWS · Docker · Git · GitHub · VS Code · Linux · FastAPI |
+## 🚀 Featured Projects
 
-<details>
-<summary><b>View technical skills with logos</b></summary>
-
-
-<h3>👩‍💻 Programming & Databases</h3>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,sqlite" alt="Database and programming icons"/><br>Python · SQL · MySQL · PostgreSQL · SQLite
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<sub>01 &nbsp; / &nbsp; DATA ENGINEERING</sub>
+<h3><a href="https://github.com/vaishnavSD/BDA-Hackathon-">FactoryPulse ↗</a></h3>
+<p>For our factory monitoring project, I built the PySpark batch pipeline that processes historical machine data.</p>
+<a href="https://github.com/vaishnavSD/BDA-Hackathon-/pull/1"><b>Explore my ETL code →</b></a>
+</td>
