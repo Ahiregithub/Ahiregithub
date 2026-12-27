@@ -1,42 +1,31 @@
-<h2 align="center">💻 Technical Skills</h2>
+<img width="100%" alt="Nandini Ahire" src="https://capsule-render.vercel.app/api?type=waving&color=0:101B42,55:5035AB,100:087E91&height=175&section=header&text=Nandini%20Ahire&fontSize=50&fontColor=ffffff&fontAlignY=38"/>
 
-<h3>👩‍💻 Programming & Databases</h3>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,sqlite" />
+<h3 align="center">Data Engineering &nbsp; · &nbsp; Data Analytics &nbsp; · &nbsp; AI</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1800&color=8974E8&center=true&vCenter=true&width=450&lines=Building+PySpark+pipelines;Exploring+data+with+SQL;Turning+questions+into+charts" alt="PySpark pipelines, SQL analysis and AI-powered charts">
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/nandini-ahire-283622234"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:ahirenandini354@gmail.com"><img src="https://img.shields.io/badge/Email-6246B5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<h3>⚙️ Data Engineering</h3>
+I’m Nandini, based in India. I build pipelines for machine data and tools that let people explore databases in English or Hinglish. I like making it easy to trace a chart back to the SQL behind it.
 
-<p>
-  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ETL_Pipelines-6A0DAD?style=for-the-badge"/>
-</p>
+## 🚀 Featured Projects
 
-<h3>📊 Data Analytics & Visualization</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-</p>
-
-<h3>🤖 Artificial Intelligence & Machine Learning</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/RAG-009688?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-</p>
-
-<h3>☁️ Cloud & Developer Tools</h3>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,vscode,linux,fastapi" />
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<sub>01 &nbsp; / &nbsp; DATA ENGINEERING</sub>
+<h3>FactoryPulse</h3>
+<p>For our factory monitoring project, I built the PySpark batch pipeline that processes historical machine data.</p>
+<a href="https://github.com/vaishnavSD/BDA-Hackathon-/pull/1"><b>Explore my ETL code →</b></a>
+</td>
+<td width="50%" valign="top">
+<sub>02 &nbsp; / &nbsp; AI + ANALYTICS</sub>
+<h3>QueryMind AI</h3>
+<p>I built a database assistant that turns questions into read-only SQL and remembers context across follow-up questions.</p>
+<a href="https://github.com/Ahiregithub/QueryMind-AI"><b>Explore the repository →</b></a>
+</td>
+</tr>
+</table>
